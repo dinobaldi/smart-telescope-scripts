@@ -1,0 +1,265 @@
+{
+ "1-capture/find-telescope": {
+  "tagline": "Who is there? Finds the telescope on your network and shows what it can do.",
+  "terminal": [
+   "$ python find_telescope.py",
+   "192.168.1.40:32323",
+   "  Camera 0",
+   "      width: 1080   height: 1920",
+   "      temperature: 8.5",
+   "  Telescope 0",
+   "      altitude: 60.0   tracking: True",
+   "  Focuser 0",
+   "      position: 1650"
+  ]
+ },
+ "1-capture/fast-capture": {
+  "tagline": "Exposes the next frame while it is still downloading the last one.",
+  "terminal": [
+   "simulator, 3 s exposures, 2 s download",
+   "",
+   "$ python fast_capture.py --mode safe",
+   "10 frames, 5.3 s each,",
+   "the shutter is open 57% of the time",
+   "",
+   "$ python fast_capture.py --mode fast",
+   "10 frames, 3.3 s each,",
+   "the shutter is open 90% of the time"
+  ]
+ },
+ "1-capture/star-focus": {
+  "tagline": "Focus on real stars, with the filter you are really using.",
+  "terminal": [
+   "$ python star_focus.py --exposure 10",
+   "position 1570: radius 5.28 px",
+   "position 1600: radius 4.01 px",
+   "position 1630: radius 2.59 px",
+   "position 1660: radius 2.13 px",
+   "position 1645: radius 1.90 px",
+   "position 1675: radius 2.82 px",
+   "focus at 1645, radius 1.90 px"
+  ]
+ },
+ "1-capture/exposure-test": {
+  "tagline": "10, 20 or 30 seconds? Let the sky answer, not the forums.",
+  "steps": [
+   "Shoot a few frames per exposure",
+   "Count the trailed ones",
+   "Add the real dead time",
+   "Good minutes per hour"
+  ]
+ },
+ "1-capture/night-session": {
+  "tagline": "A whole night on its own, from a small text file.",
+  "steps": [
+   "Point and look where I really am",
+   "Correct the error of the mount",
+   "Focus on a rich star field",
+   "Capture, refocus, wait for clouds",
+   "Darks and orderly closing"
+  ]
+ },
+ "1-capture/alpaca-bridge": {
+  "tagline": "Control the telescope in the field from the sofa.",
+  "steps": [
+   "Computer in the house",
+   "Raspberry Pi: \"I am the telescope\"",
+   "Real telescope in the field"
+  ]
+ },
+ "2-live/live-stack": {
+  "tagline": "Watch the picture grow while the telescope is working."
+ },
+ "2-live/publish-page": {
+  "tagline": "Your night online for friends, free and without a server.",
+  "steps": [
+   "Take only pictures and pages",
+   "Build one single commit",
+   "Check that the branch is ours",
+   "Replace it: GitHub Pages does the rest"
+  ]
+ },
+ "3-prepare/night-inventory": {
+  "tagline": "How many hours do I really have on that nebula?",
+  "terminal": [
+   "$ python night_inventory.py frames --by total",
+   "object        nights  frames  hours  used_percent",
+   "IC1318_LP30   1       19      0.16   51",
+   "NGC281_LP20   1       766     4.26   80",
+   "...",
+   "809 frames, 4.6 hours of light"
+  ]
+ },
+ "3-prepare/sort-frames": {
+  "tagline": "Same names, same folders, same header for every program.",
+  "terminal": [
+   "$ python sort_frames.py download --out sorted",
+   "",
+   "sorted/",
+   "  NGC 281/",
+   "    LP/",
+   "      Light_NGC 281_20.0s_LP_20261222-225808.fit",
+   "  _calibration/",
+   "    DARK_20s/",
+   "      DARK_20.0s_20261222-233000.fit"
+  ]
+ },
+ "3-prepare/prepare-night": {
+  "tagline": "Out the bad frames, off the defects of the sensor. Even without darks.",
+  "terminal": [
+   "$ python prepare_night.py frames --out clean",
+   "85 files: 75 good, 10 trailed",
+   "Sensor pattern: 0 hot pixels,",
+   "                fixed noise 21.7 ADU",
+   "75 clean frames in clean"
+  ]
+ },
+ "4-process/siril-stack": {
+  "tagline": "From a folder of frames to a finished picture, with one command."
+ },
+ "4-process/siril-catalogs": {
+  "tagline": "Star catalogues on your disk: Siril works even without internet.",
+  "terminal": [
+   "$ python siril_catalogs.py D:/Catalogs --what all --list",
+   "stars: 1 files, 1.1 GB compressed",
+   "    1142 MB  siril_cat_healpix8_astro.dat.bz2",
+   "colour: 48 files, 10.6 GB compressed",
+   "      75 MB  siril_cat1_healpix8_xpsamp_0.dat.bz2",
+   "      ..."
+  ]
+ },
+ "4-process/cover-crop": {
+  "tagline": "Cuts the ragged borders of the stack, and only those."
+ },
+ "4-process/siril-starless": {
+  "tagline": "Stars on one side, nebula on the other: each with its own stretch.",
+  "steps": [
+   "StarNet separates the stars",
+   "Strong stretch on the nebula",
+   "Gentle stretch on the stars",
+   "Together again: three versions"
+  ]
+ },
+ "4-process/starless-finish": {
+  "tagline": "The finishing touch, always done in the same way.",
+  "steps": [
+   "Flatten the sky",
+   "Map: where is the nebula?",
+   "Clean only where it is sky",
+   "Stretch keeping the colour",
+   "Round the cores of the stars"
+  ]
+ },
+ "4-process/gentle-nebula": {
+  "tagline": "Keep your natural photo. Add only the light of the nebula.",
+  "steps": [
+   "Photo you already like",
+   "Nebula cleaned scale by scale",
+   "A veil of light, no hard edges",
+   "Sky and stars almost unchanged"
+  ]
+ },
+ "4-process/local-contrast": {
+  "tagline": "More depth in the nebula, no black rings around the stars."
+ },
+ "4-process/gimp-nebula": {
+  "tagline": "An automatic GIMP retouch, that you can still open and change."
+ },
+ "4-process/job-queue": {
+  "tagline": "Long jobs all night long, one after the other, without babysitting.",
+  "terminal": [
+   "$ python job_queue.py tonight.txt",
+   "17:13 IC 434 (attempt 1, limit 60 min)",
+   "      ok, 21.4 min",
+   "17:35 M 33 (attempt 1, limit 90 min)",
+   "      stopped, too long, 90.0 min",
+   "19:05 M 31 (attempt 1, limit 60 min)",
+   "      ok, 18.2 min",
+   "19:23 M 33 (attempt 2, limit 90 min)"
+  ]
+ },
+ "4-process/windows-autopilot": {
+  "tagline": "Presses the buttons of the programs that only have buttons.",
+  "steps": [
+   "Photograph the window",
+   "Read the labels (Windows OCR)",
+   "Click the right button",
+   "Wait until it has finished",
+   "Pause if somebody uses the PC"
+  ]
+ },
+ "5-measure/night-report": {
+  "tagline": "The medical chart of a night, frame by frame."
+ },
+ "5-measure/stack-quality": {
+  "tagline": "Which stack is really better? Numbers instead of opinions.",
+  "terminal": [
+   "IC 434, Seestar S50",
+   "",
+   "file      min     R     G     B   mean/hour",
+   "LP        102  8.77  4.58  2.93        4.16",
+   "IR-cut     45  3.60  2.22  2.24        3.11",
+   "all LP    121  9.86  4.98  3.36        4.27"
+  ]
+ },
+ "5-measure/sky-brightness": {
+  "tagline": "How dark is my sky? The telescope itself is the meter.",
+  "steps": [
+   "Recognise the stars in the frame",
+   "Compare them with Gaia",
+   "How much signal is one magnitude?",
+   "Brightness of the empty sky"
+  ]
+ },
+ "5-measure/sensor-gain": {
+  "tagline": "How many electrons is one unit of my camera?"
+ },
+ "6-present/align-pictures": {
+  "tagline": "Two photos of the same object, exactly one on top of the other."
+ },
+ "6-present/caption-photo": {
+  "tagline": "Name and technical data under the photo, not on top of it."
+ },
+ "7-sky/planet-planner": {
+  "tagline": "When is it worth pointing at a planet, and how big will it be.",
+  "terminal": [
+   "Rome, 10 February 2027, 250 mm, 2.9 micron pixels",
+   "",
+   "planet    from     to  altitude  diameter  pixels",
+   "venus    06:30  06:40       16°     17.4\"     7.3",
+   "mars     19:50  06:40       62°     13.6\"     5.7",
+   "jupiter  18:55  05:55       63°     45.2\"    18.9",
+   "saturn   18:10  20:15       37°     16.6\"     6.9"
+  ]
+ },
+ "7-sky/eclipse-calculator": {
+  "tagline": "The solar eclipse minute by minute, from your garden.",
+  "terminal": [
+   "Rome, 2 August 2027",
+   "",
+   "  begins   10:02:15   Sun at  42.3°",
+   "  maximum  11:12:45   area  75%   Sun at  54.3°",
+   "  ends     12:26:40   Sun at  63.6°",
+   "",
+   "  10:42  ##################            45%",
+   "  11:02  ############################  70%",
+   "  11:42  ###################           47%"
+  ]
+ },
+ "7-sky/moon-sites": {
+  "tagline": "The Apollo landing sites on YOUR photo of the Moon."
+ },
+ "7-sky/allsky-timelapse": {
+  "tagline": "A clean timelapse from the all-sky camera, without flashes.",
+  "steps": [
+   "Look at every frame",
+   "Discard the wrong exposures",
+   "Keep the real changes of light",
+   "Hide roofs and neighbours",
+   "Build the film"
+  ]
+ },
+ "7-sky/cloud-map": {
+  "tagline": "The real clouds above your area, updated every ten minutes."
+ }
+}

@@ -1,0 +1,12 @@
+# The capture scripts (folder 1-capture) need nothing: plain Python is enough.
+# All the others use these, installed with:  pip install -r requirements.txt
+numpy>=1.24
+opencv-python-headless>=4.8
+astropy>=5.3
+matplotlib>=3.7
+pillow>=10
+tifffile>=2023.7
+certifi>=2023.7            # security certificates for the scripts that use the internet
+
+# Optional: brings its own ffmpeg, for allsky-timelapse
+# imageio-ffmpeg

@@ -1,0 +1,14 @@
+{
+  "capture": "alpaca",
+  "output": "frames",
+  "exposure": 20,
+  "gain": 80,
+  "refocus_minutes": 90,
+  "focus": {"exposure": 10, "step": 30, "points": 5},
+  "darks": {"count": 20, "filter": 0},
+  "targets": [
+    {"name": "NGC 281", "ra": 13.25, "dec": 56.62, "filter": 2, "until": "23:30"},
+    {"name": "IC 434", "ra": 85.25, "dec": -2.45, "filter": 2, "until": "02:30",
+     "focus_on": [83.82, -5.39]}
+  ]
+}
