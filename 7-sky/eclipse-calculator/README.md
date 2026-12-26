@@ -2,6 +2,8 @@
 
 # eclipse-calculator
 
+*[Leggi in italiano](README.it.md)*
+
 **The solar eclipse minute by minute, from your garden.**
 
 ## Why it is useful

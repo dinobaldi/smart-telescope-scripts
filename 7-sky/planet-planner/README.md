@@ -2,6 +2,8 @@
 
 # planet-planner
 
+*[Leggi in italiano](README.it.md)*
+
 **When is it worth pointing at a planet, and how big will it be.**
 
 ## Why it is useful

@@ -2,6 +2,8 @@
 
 # gimp-nebula
 
+*[Leggi in italiano](README.it.md)*
+
 **An automatic GIMP retouch, that you can still open and change.**
 
 ## Why it is useful

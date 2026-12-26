@@ -2,6 +2,8 @@
 
 # sensor-gain
 
+*[Leggi in italiano](README.it.md)*
+
 **How many electrons is one unit of my camera?**
 
 ## Why it is useful

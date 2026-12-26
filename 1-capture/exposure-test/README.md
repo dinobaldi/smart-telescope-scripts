@@ -2,6 +2,8 @@
 
 # exposure-test
 
+*[Leggi in italiano](README.it.md)*
+
 **10, 20 or 30 seconds? Let the sky answer, not the forums.**
 
 ## Why it is useful

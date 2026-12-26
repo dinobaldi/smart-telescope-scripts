@@ -2,6 +2,8 @@
 
 # siril-stack
 
+*[Leggi in italiano](README.it.md)*
+
 **From a folder of frames to a finished picture, with one command.**
 
 ## Why it is useful

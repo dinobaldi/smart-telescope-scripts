@@ -2,6 +2,8 @@
 
 # stack-quality
 
+*[Leggi in italiano](README.it.md)*
+
 **Which stack is really better? Numbers instead of opinions.**
 
 ## Why it is useful

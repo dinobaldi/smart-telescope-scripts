@@ -2,6 +2,8 @@
 
 # live-stack
 
+*[Leggi in italiano](README.it.md)*
+
 **Watch the picture grow while the telescope is working.**
 
 ## Why it is useful

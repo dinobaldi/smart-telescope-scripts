@@ -2,6 +2,8 @@
 
 # local-contrast
 
+*[Leggi in italiano](README.it.md)*
+
 **More depth in the nebula, no black rings around the stars.**
 
 ## Why it is useful

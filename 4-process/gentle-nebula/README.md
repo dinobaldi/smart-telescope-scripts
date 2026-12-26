@@ -2,6 +2,8 @@
 
 # gentle-nebula
 
+*[Leggi in italiano](README.it.md)*
+
 **Keep your natural photo. Add only the light of the nebula.**
 
 ## Why it is useful

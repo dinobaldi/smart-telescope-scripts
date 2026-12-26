@@ -2,6 +2,8 @@
 
 # job-queue
 
+*[Leggi in italiano](README.it.md)*
+
 **Long jobs all night long, one after the other, without babysitting.**
 
 ## Why it is useful

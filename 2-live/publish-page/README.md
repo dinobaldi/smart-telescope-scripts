@@ -2,6 +2,8 @@
 
 # publish-page
 
+*[Leggi in italiano](README.it.md)*
+
 **Your night online for friends, free and without a server.**
 
 ## Why it is useful

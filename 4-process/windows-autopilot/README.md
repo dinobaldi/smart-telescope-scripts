@@ -2,6 +2,8 @@
 
 # windows-autopilot
 
+*[Leggi in italiano](README.it.md)*
+
 **Presses the buttons of the programs that only have buttons.**
 
 ## Why it is useful

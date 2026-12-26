@@ -18,6 +18,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 WIDTH, HEIGHT, SPLIT = 1280, 420, 640
 COLOURS = {"1-capture": "#ffb454", "2-live": "#ff7a90", "3-prepare": "#7fd1ae", "4-process": "#c79bff",
            "5-measure": "#6cb6ff", "6-present": "#ffd86b", "7-sky": "#8fd3ff"}
+ITALIAN = {"1-capture": "riprese", "2-live": "diretta", "3-prepare": "preparazione", "4-process": "elaborazione",
+           "5-measure": "misure", "6-present": "presentazione", "7-sky": "cielo"}
 SANS = ("/System/Library/Fonts/Avenir Next.ttc", "C:/Windows/Fonts/segoeui.ttf",
         "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")
 MONO = ("/System/Library/Fonts/Menlo.ttc", "C:/Windows/Fonts/consola.ttf",
@@ -96,8 +98,11 @@ def panel_steps(draw, steps, colour):
         draw.text((left + 60, middle), step, font=letters, fill="#e8ecf5", anchor="lm")
 
 
-def make(tool, data):
+def make(tool, data, italian=False):
     group, name = tool.split("/")
+    label = ITALIAN[group] if italian else group.split("-", 1)[1]
+    if italian:
+        data = {**data, **data["it"]}       # the output of the programs stays in English
     colour = COLOURS[group]
     image = background(tool)
     draw = ImageDraw.Draw(image)
@@ -109,7 +114,7 @@ def make(tool, data):
         panel_picture(image, os.path.join(HERE, "samples", name + ".jpg"))
         draw = ImageDraw.Draw(image)
     draw.rectangle((0, 0, 8, HEIGHT), fill=colour)
-    draw.text((48, 58), group.split("-", 1)[1].upper(), font=font(20), fill=colour)
+    draw.text((48, 58), label.upper(), font=font(20), fill=colour)
     size = 58
     while draw.textlength(name, font=font(size)) > SPLIT - 90:
         size -= 2
@@ -117,31 +122,33 @@ def make(tool, data):
     for i, line in enumerate(wrap(draw, data["tagline"], font(26), SPLIT - 100)):
         draw.text((48, 188 + i * 36), line, font=font(26), fill="#c3cbdc")
     draw.text((48, HEIGHT - 52), "smart-telescope-scripts  ·  Dino Baldi", font=font(17), fill="#7f8aa3")
-    image.save(os.path.join(HERE, "covers", name + ".png"), optimize=True)
+    image.save(os.path.join(HERE, "covers", *["it"] * italian, name + ".png"), optimize=True)
 
 
-def collection(names):
+def collection(names, italian=False):
     """The cover of the main page: a wall with the covers of all the tools."""
     image = background("collection")
     draw = ImageDraw.Draw(image)
     columns, wide = 5, 126
     tall = round(wide * HEIGHT / WIDTH)
     for i, name in enumerate(names):
-        with Image.open(os.path.join(HERE, "covers", name + ".png")) as cover:
+        with Image.open(os.path.join(HERE, "covers", *["it"] * italian, name + ".png")) as cover:
             small = cover.convert("RGB").resize((wide, tall), Image.LANCZOS)
         image.paste(small, (WIDTH - columns * (wide + 6) - 8 + i % columns * (wide + 6), 46 + i // columns * (tall + 6)))
     for i, word in enumerate(("smart", "telescope", "scripts")):
         draw.text((46, 40 + i * 68), word, font=font(62), fill="#ffffff")
-    draw.text((48, 266), f"{len(names)} tools to get more out of your nights", font=font(25), fill="#c3cbdc")
-    draw.text((48, HEIGHT - 52), "Dino Baldi  ·  MIT license", font=font(17), fill="#7f8aa3")
-    image.save(os.path.join(HERE, "covers", "collection.png"), optimize=True)
+    text = "strumenti per sfruttare di più le tue notti" if italian else "tools to get more out of your nights"
+    draw.text((48, 266), f"{len(names)} {text}", font=font(25), fill="#c3cbdc")
+    draw.text((48, HEIGHT - 52), "Dino Baldi  ·  " + ("licenza MIT" if italian else "MIT license"), font=font(17), fill="#7f8aa3")
+    image.save(os.path.join(HERE, "covers", *["it"] * italian, "collection.png"), optimize=True)
 
 
 if __name__ == "__main__":
     with open(os.path.join(HERE, "covers.json"), encoding="utf-8") as f:
         covers = json.load(f)
-    os.makedirs(os.path.join(HERE, "covers"), exist_ok=True)
-    for tool, data in covers.items():
-        make(tool, data)
-    collection([tool.split("/")[1] for tool in covers])
-    print(len(covers) + 1, "covers")
+    os.makedirs(os.path.join(HERE, "covers", "it"), exist_ok=True)
+    for italian in (False, True):
+        for tool, data in covers.items():
+            make(tool, data, italian)
+        collection([tool.split("/")[1] for tool in covers], italian)
+    print(2 * (len(covers) + 1), "covers")

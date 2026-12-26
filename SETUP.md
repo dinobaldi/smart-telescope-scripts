@@ -1,5 +1,7 @@
 # The card of your setup
 
+*[Leggi in italiano](SETUP.it.md)*
+
 I wrote these scripts for my telescope: a Seestar S50, with N.I.N.A. for the automatic nights and Siril for the processing. Yours is different, and that is fine. Everything that changes from one setup to another is an **option** of the command line, or a line of the plan of [night-session](1-capture/night-session): you do not have to touch the code.
 
 Spend ten minutes filling in this card, once. Then every page of the collection has a table, *Make it work with your setup*, that tells you where to write these numbers.

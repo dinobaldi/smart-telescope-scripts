@@ -2,6 +2,8 @@
 
 # sort-frames
 
+*[Leggi in italiano](README.it.md)*
+
 **Same names, same folders, same header for every program.**
 
 ## Why it is useful

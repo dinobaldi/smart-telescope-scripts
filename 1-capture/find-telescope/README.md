@@ -2,6 +2,8 @@
 
 # find-telescope
 
+*[Leggi in italiano](README.it.md)*
+
 **Who is there? Finds the telescope on your network and shows what it can do.**
 
 ## Why it is useful

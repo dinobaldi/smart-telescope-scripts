@@ -2,6 +2,8 @@
 
 # siril-catalogs
 
+*[Leggi in italiano](README.it.md)*
+
 **Star catalogues on your disk: Siril works even without internet.**
 
 ## Why it is useful

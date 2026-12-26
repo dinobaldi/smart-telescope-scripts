@@ -2,6 +2,8 @@
 
 # cover-crop
 
+*[Leggi in italiano](README.it.md)*
+
 **Cuts the ragged borders of the stack, and only those.**
 
 ## Why it is useful

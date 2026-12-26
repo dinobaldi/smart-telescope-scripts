@@ -2,6 +2,8 @@
 
 # sky-brightness
 
+*[Leggi in italiano](README.it.md)*
+
 **How dark is my sky? The telescope itself is the meter.**
 
 ## Why it is useful

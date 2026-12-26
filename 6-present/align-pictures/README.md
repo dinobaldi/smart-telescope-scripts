@@ -2,6 +2,8 @@
 
 # align-pictures
 
+*[Leggi in italiano](README.it.md)*
+
 **Two photos of the same object, exactly one on top of the other.**
 
 ## Why it is useful

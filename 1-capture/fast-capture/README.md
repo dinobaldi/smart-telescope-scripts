@@ -2,6 +2,8 @@
 
 # fast-capture
 
+*[Leggi in italiano](README.it.md)*
+
 **Exposes the next frame while it is still downloading the last one.**
 
 ## Why it is useful

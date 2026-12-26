@@ -2,6 +2,8 @@
 
 # moon-sites
 
+*[Leggi in italiano](README.it.md)*
+
 **The Apollo landing sites on YOUR photo of the Moon.**
 
 ## Why it is useful

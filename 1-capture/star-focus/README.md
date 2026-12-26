@@ -2,6 +2,8 @@
 
 # star-focus
 
+*[Leggi in italiano](README.it.md)*
+
 **Focus on real stars, with the filter you are really using.**
 
 ## Why it is useful

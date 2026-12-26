@@ -2,6 +2,8 @@
 
 # prepare-night
 
+*[Leggi in italiano](README.it.md)*
+
 **Out the bad frames, off the defects of the sensor. Even without darks.**
 
 ## Why it is useful

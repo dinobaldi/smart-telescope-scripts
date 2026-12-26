@@ -2,6 +2,8 @@
 
 # night-session
 
+*[Leggi in italiano](README.it.md)*
+
 **A whole night on its own, from a small text file.**
 
 ## Why it is useful

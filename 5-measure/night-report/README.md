@@ -2,6 +2,8 @@
 
 # night-report
 
+*[Leggi in italiano](README.it.md)*
+
 **The medical chart of a night, frame by frame.**
 
 ## Why it is useful

@@ -2,6 +2,8 @@
 
 # caption-photo
 
+*[Leggi in italiano](README.it.md)*
+
 **Name and technical data under the photo, not on top of it.**
 
 ## Why it is useful

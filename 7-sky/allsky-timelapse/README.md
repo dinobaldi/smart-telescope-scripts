@@ -2,6 +2,8 @@
 
 # allsky-timelapse
 
+*[Leggi in italiano](README.it.md)*
+
 **A clean timelapse from the all-sky camera, without flashes.**
 
 ## Why it is useful

@@ -2,6 +2,8 @@
 
 # starless-finish
 
+*[Leggi in italiano](README.it.md)*
+
 **The finishing touch, always done in the same way.**
 
 ## Why it is useful

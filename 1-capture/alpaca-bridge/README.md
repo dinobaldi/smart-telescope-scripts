@@ -2,6 +2,8 @@
 
 # alpaca-bridge
 
+*[Leggi in italiano](README.it.md)*
+
 **Control the telescope in the field from the sofa.**
 
 ## Why it is useful

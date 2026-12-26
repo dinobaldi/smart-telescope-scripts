@@ -11,7 +11,10 @@
    "      altitude: 60.0   tracking: True",
    "  Focuser 0",
    "      position: 1650"
-  ]
+  ],
+  "it": {
+   "tagline": "Chi c'è? Trova il telescopio in rete e mostra che cosa sa fare."
+  }
  },
  "1-capture/fast-capture": {
   "tagline": "Exposes the next frame while it is still downloading the last one.",
@@ -25,7 +28,10 @@
    "$ python fast_capture.py --mode fast",
    "10 frames, 3.3 s each,",
    "the shutter is open 90% of the time"
-  ]
+  ],
+  "it": {
+   "tagline": "Riprende la posa successiva mentre sta ancora scaricando la precedente."
+  }
  },
  "1-capture/star-focus": {
   "tagline": "Focus on real stars, with the filter you are really using.",
@@ -38,7 +44,10 @@
    "position 1645: radius 1.90 px",
    "position 1675: radius 2.82 px",
    "focus at 1645, radius 1.90 px"
-  ]
+  ],
+  "it": {
+   "tagline": "Mette a fuoco sulle stelle vere, con il filtro che stai davvero usando."
+  }
  },
  "1-capture/exposure-test": {
   "tagline": "10, 20 or 30 seconds? Let the sky answer, not the forums.",
@@ -47,7 +56,16 @@
    "Count the trailed ones",
    "Add the real dead time",
    "Good minutes per hour"
-  ]
+  ],
+  "it": {
+   "tagline": "10, 20 o 30 secondi? Lascia rispondere il cielo, non i forum.",
+   "steps": [
+    "Qualche posa per ogni durata",
+    "Conta quelle mosse",
+    "Aggiunge i tempi morti veri",
+    "Minuti buoni ogni ora"
+   ]
+  }
  },
  "1-capture/night-session": {
   "tagline": "A whole night on its own, from a small text file.",
@@ -57,7 +75,17 @@
    "Focus on a rich star field",
    "Capture, refocus, wait for clouds",
    "Darks and orderly closing"
-  ]
+  ],
+  "it": {
+   "tagline": "Una notte intera da sola, a partire da un piccolo file di testo.",
+   "steps": [
+    "Punta e guarda dove si trova",
+    "Corregge l'errore di puntamento",
+    "Fuoco su un campo ricco di stelle",
+    "Riprende, e se è nuvoloso aspetta",
+    "Dark e chiusura ordinata"
+   ]
+  }
  },
  "1-capture/alpaca-bridge": {
   "tagline": "Control the telescope in the field from the sofa.",
@@ -65,10 +93,21 @@
    "Computer in the house",
    "Raspberry Pi: \"I am the telescope\"",
    "Real telescope in the field"
-  ]
+  ],
+  "it": {
+   "tagline": "Comanda dal divano il telescopio in giardino.",
+   "steps": [
+    "Computer in casa",
+    "Raspberry Pi: «sono io il telescopio»",
+    "Telescopio vero in giardino"
+   ]
+  }
  },
  "2-live/live-stack": {
-  "tagline": "Watch the picture grow while the telescope is working."
+  "tagline": "Watch the picture grow while the telescope is working.",
+  "it": {
+   "tagline": "Guarda la foto crescere mentre il telescopio lavora."
+  }
  },
  "2-live/publish-page": {
   "tagline": "Your night online for friends, free and without a server.",
@@ -77,7 +116,16 @@
    "Build one single commit",
    "Check that the branch is ours",
    "Replace it: GitHub Pages does the rest"
-  ]
+  ],
+  "it": {
+   "tagline": "La tua notte online per gli amici, gratis e senza server.",
+   "steps": [
+    "Prende solo foto e pagine",
+    "Costruisce un unico commit",
+    "Controlla che il ramo sia nostro",
+    "Lo sostituisce: al resto pensa GitHub"
+   ]
+  }
  },
  "3-prepare/night-inventory": {
   "tagline": "How many hours do I really have on that nebula?",
@@ -88,7 +136,10 @@
    "NGC281_LP20   1       766     4.26   80",
    "...",
    "809 frames, 4.6 hours of light"
-  ]
+  ],
+  "it": {
+   "tagline": "Quante ore ho davvero su quella nebulosa?"
+  }
  },
  "3-prepare/sort-frames": {
   "tagline": "Same names, same folders, same header for every program.",
@@ -102,7 +153,10 @@
    "  _calibration/",
    "    DARK_20s/",
    "      DARK_20.0s_20261222-233000.fit"
-  ]
+  ],
+  "it": {
+   "tagline": "Stessi nomi, stesse cartelle, stessa intestazione per ogni programma."
+  }
  },
  "3-prepare/prepare-night": {
   "tagline": "Out the bad frames, off the defects of the sensor. Even without darks.",
@@ -112,10 +166,16 @@
    "Sensor pattern: 0 hot pixels,",
    "                fixed noise 21.7 ADU",
    "75 clean frames in clean"
-  ]
+  ],
+  "it": {
+   "tagline": "Via le pose brutte e i difetti del sensore. Anche senza dark."
+  }
  },
  "4-process/siril-stack": {
-  "tagline": "From a folder of frames to a finished picture, with one command."
+  "tagline": "From a folder of frames to a finished picture, with one command.",
+  "it": {
+   "tagline": "Dalla cartella di pose alla foto finita, con un solo comando."
+  }
  },
  "4-process/siril-catalogs": {
   "tagline": "Star catalogues on your disk: Siril works even without internet.",
@@ -126,10 +186,16 @@
    "colour: 48 files, 10.6 GB compressed",
    "      75 MB  siril_cat1_healpix8_xpsamp_0.dat.bz2",
    "      ..."
-  ]
+  ],
+  "it": {
+   "tagline": "I cataloghi di stelle sul tuo disco: Siril lavora anche senza internet."
+  }
  },
  "4-process/cover-crop": {
-  "tagline": "Cuts the ragged borders of the stack, and only those."
+  "tagline": "Cuts the ragged borders of the stack, and only those.",
+  "it": {
+   "tagline": "Taglia i bordi rovinati dello stack, e solo quelli."
+  }
  },
  "4-process/siril-starless": {
   "tagline": "Stars on one side, nebula on the other: each with its own stretch.",
@@ -138,7 +204,16 @@
    "Strong stretch on the nebula",
    "Gentle stretch on the stars",
    "Together again: three versions"
-  ]
+  ],
+  "it": {
+   "tagline": "Stelle da una parte, nebulosa dall'altra: a ciascuna il suo stiramento.",
+   "steps": [
+    "StarNet separa le stelle",
+    "Stiramento forte per la nebulosa",
+    "Stiramento delicato per le stelle",
+    "Di nuovo insieme: tre versioni"
+   ]
+  }
  },
  "4-process/starless-finish": {
   "tagline": "The finishing touch, always done in the same way.",
@@ -148,7 +223,17 @@
    "Clean only where it is sky",
    "Stretch keeping the colour",
    "Round the cores of the stars"
-  ]
+  ],
+  "it": {
+   "tagline": "La rifinitura, fatta sempre allo stesso modo.",
+   "steps": [
+    "Appiana il cielo",
+    "Mappa: dov'è la nebulosa?",
+    "Pulisce solo dove è cielo",
+    "Stira conservando il colore",
+    "Arrotonda il cuore delle stelle"
+   ]
+  }
  },
  "4-process/gentle-nebula": {
   "tagline": "Keep your natural photo. Add only the light of the nebula.",
@@ -157,13 +242,28 @@
    "Nebula cleaned scale by scale",
    "A veil of light, no hard edges",
    "Sky and stars almost unchanged"
-  ]
+  ],
+  "it": {
+   "tagline": "Tieni la tua foto naturale. Aggiungi solo la luce della nebulosa.",
+   "steps": [
+    "La foto che già ti piace",
+    "Nebulosa pulita scala per scala",
+    "Un velo di luce, senza bordi netti",
+    "Cielo e stelle quasi invariati"
+   ]
+  }
  },
  "4-process/local-contrast": {
-  "tagline": "More depth in the nebula, no black rings around the stars."
+  "tagline": "More depth in the nebula, no black rings around the stars.",
+  "it": {
+   "tagline": "Più profondità alla nebulosa, niente anelli neri intorno alle stelle."
+  }
  },
  "4-process/gimp-nebula": {
-  "tagline": "An automatic GIMP retouch, that you can still open and change."
+  "tagline": "An automatic GIMP retouch, that you can still open and change.",
+  "it": {
+   "tagline": "Un ritocco automatico in GIMP, che puoi ancora aprire e cambiare."
+  }
  },
  "4-process/job-queue": {
   "tagline": "Long jobs all night long, one after the other, without babysitting.",
@@ -176,7 +276,10 @@
    "19:05 M 31 (attempt 1, limit 60 min)",
    "      ok, 18.2 min",
    "19:23 M 33 (attempt 2, limit 90 min)"
-  ]
+  ],
+  "it": {
+   "tagline": "Lavori lunghi per tutta la notte, uno dopo l'altro, senza fare la guardia."
+  }
  },
  "4-process/windows-autopilot": {
   "tagline": "Presses the buttons of the programs that only have buttons.",
@@ -186,10 +289,23 @@
    "Click the right button",
    "Wait until it has finished",
    "Pause if somebody uses the PC"
-  ]
+  ],
+  "it": {
+   "tagline": "Preme i pulsanti dei programmi che hanno solo pulsanti.",
+   "steps": [
+    "Fotografa la finestra",
+    "Legge le scritte (OCR di Windows)",
+    "Fa clic sul pulsante giusto",
+    "Aspetta che abbia finito",
+    "Si ferma se qualcuno usa il PC"
+   ]
+  }
  },
  "5-measure/night-report": {
-  "tagline": "The medical chart of a night, frame by frame."
+  "tagline": "The medical chart of a night, frame by frame.",
+  "it": {
+   "tagline": "La cartella clinica di una notte, posa per posa."
+  }
  },
  "5-measure/stack-quality": {
   "tagline": "Which stack is really better? Numbers instead of opinions.",
@@ -200,7 +316,10 @@
    "LP        102  8.77  4.58  2.93        4.16",
    "IR-cut     45  3.60  2.22  2.24        3.11",
    "all LP    121  9.86  4.98  3.36        4.27"
-  ]
+  ],
+  "it": {
+   "tagline": "Quale stack è davvero migliore? Numeri invece di opinioni."
+  }
  },
  "5-measure/sky-brightness": {
   "tagline": "How dark is my sky? The telescope itself is the meter.",
@@ -209,16 +328,34 @@
    "Compare them with Gaia",
    "How much signal is one magnitude?",
    "Brightness of the empty sky"
-  ]
+  ],
+  "it": {
+   "tagline": "Quanto è buio il mio cielo? Lo strumento di misura è il telescopio.",
+   "steps": [
+    "Riconosce le stelle nella posa",
+    "Le confronta con Gaia",
+    "Quanto segnale vale una magnitudine?",
+    "Luminosità del cielo vuoto"
+   ]
+  }
  },
  "5-measure/sensor-gain": {
-  "tagline": "How many electrons is one unit of my camera?"
+  "tagline": "How many electrons is one unit of my camera?",
+  "it": {
+   "tagline": "Quanti elettroni vale un'unità della mia camera?"
+  }
  },
  "6-present/align-pictures": {
-  "tagline": "Two photos of the same object, exactly one on top of the other."
+  "tagline": "Two photos of the same object, exactly one on top of the other.",
+  "it": {
+   "tagline": "Due foto dello stesso oggetto, esattamente una sopra l'altra."
+  }
  },
  "6-present/caption-photo": {
-  "tagline": "Name and technical data under the photo, not on top of it."
+  "tagline": "Name and technical data under the photo, not on top of it.",
+  "it": {
+   "tagline": "Nome e dati tecnici sotto la foto, non sopra."
+  }
  },
  "7-sky/planet-planner": {
   "tagline": "When is it worth pointing at a planet, and how big will it be.",
@@ -230,7 +367,10 @@
    "mars     19:50  06:40       62°     13.6\"     5.7",
    "jupiter  18:55  05:55       63°     45.2\"    18.9",
    "saturn   18:10  20:15       37°     16.6\"     6.9"
-  ]
+  ],
+  "it": {
+   "tagline": "Quando conviene puntare un pianeta, e quanto sarà grande."
+  }
  },
  "7-sky/eclipse-calculator": {
   "tagline": "The solar eclipse minute by minute, from your garden.",
@@ -244,10 +384,16 @@
    "  10:42  ##################            45%",
    "  11:02  ############################  70%",
    "  11:42  ###################           47%"
-  ]
+  ],
+  "it": {
+   "tagline": "L'eclissi di Sole minuto per minuto, da casa tua."
+  }
  },
  "7-sky/moon-sites": {
-  "tagline": "The Apollo landing sites on YOUR photo of the Moon."
+  "tagline": "The Apollo landing sites on YOUR photo of the Moon.",
+  "it": {
+   "tagline": "I luoghi degli sbarchi Apollo sulla TUA foto della Luna."
+  }
  },
  "7-sky/allsky-timelapse": {
   "tagline": "A clean timelapse from the all-sky camera, without flashes.",
@@ -257,9 +403,22 @@
    "Keep the real changes of light",
    "Hide roofs and neighbours",
    "Build the film"
-  ]
+  ],
+  "it": {
+   "tagline": "Un timelapse pulito dalla camera all-sky, senza lampi.",
+   "steps": [
+    "Guarda ogni immagine",
+    "Scarta le esposizioni sbagliate",
+    "Tiene i veri cambi di luce",
+    "Nasconde tetti e vicini",
+    "Costruisce il filmato"
+   ]
+  }
  },
  "7-sky/cloud-map": {
-  "tagline": "The real clouds above your area, updated every ten minutes."
+  "tagline": "The real clouds above your area, updated every ten minutes.",
+  "it": {
+   "tagline": "Le nuvole vere sopra la tua zona, aggiornate ogni dieci minuti."
+  }
  }
 }

@@ -2,6 +2,8 @@
 
 # night-inventory
 
+*[Leggi in italiano](README.it.md)*
+
 **How many hours do I really have on that nebula?**
 
 ## Why it is useful

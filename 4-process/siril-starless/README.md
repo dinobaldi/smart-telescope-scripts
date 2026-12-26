@@ -2,6 +2,8 @@
 
 # siril-starless
 
+*[Leggi in italiano](README.it.md)*
+
 **Stars on one side, nebula on the other: each with its own stretch.**
 
 ## Why it is useful

@@ -2,6 +2,8 @@
 
 # cloud-map
 
+*[Leggi in italiano](README.it.md)*
+
 **The real clouds above your area, updated every ten minutes.**
 
 ## Why it is useful
